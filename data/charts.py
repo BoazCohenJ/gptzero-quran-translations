@@ -38,7 +38,7 @@ ax.xaxis.grid(True, color=GRID, lw=0.8)
 frame(ax)
 fig.suptitle("Quran 64:1-12 in five English translations", x=0.02, ha="left", fontsize=17, fontweight="bold")
 fig.text(0.02, 0.86, "AI score from GPTZero 5.0", color=SOFT, fontsize=13)
-fig.subplots_adjust(left=0.27, right=0.97, top=0.81, bottom=0.1)
+fig.subplots_adjust(left=0.33, right=0.97, top=0.81, bottom=0.1)
 fig.savefig(HERE / "same_verses.png", facecolor="white")
 
 # Chart 2: eight passages from our own search
