@@ -1,0 +1,4 @@
+window,first_words,last_words,scan_date,words,document_ai_score,mean_sentence_score,text_sha1
+page opening and preamble,The Universal Declaration of Human Rights,peoples of territories under their jurisdiction.,2026-12-23,415,0.00305,0.0558,cc46e5fe4af023b0e7ad46db470a58b123696cd2
+complete preamble,Whereas recognition of the inherent dignity,peoples of territories under their jurisdiction.,2026-12-23,320,0.01899,0.1963,f44e738d78175ba75ac8b5a443be93e6a6746fe3
+second half of the preamble to the start of Article 4,Whereas the peoples of the United,4. No one shall be held,2026-12-23,320,1.00000,0.9365,06c159438deb6625c22313012232a11106b34308
