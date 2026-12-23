@@ -30,4 +30,4 @@ Eight passages are withheld until all our bounty claims are settled, so most of 
 
 ## Disclosure
 
-The author has a financial interest: seven passages from this study were submitted to GPTZero's paid bounty program, and the paper will be entered for its monthly research prize. GPTZero sponsored the API plan. The author directed the research closely, and AI assistants did much of the hands-on work. Details are in the [paper](paper.md#disclosure).
+I have a financial interest: I submitted seven passages from this study to GPTZero's paid bounty program, and I'm entering the paper for its monthly research prize. GPTZero sponsored the API plan. I directed the research closely, and AI assistants did much of the hands-on work. Details are in the [paper](paper.md#disclosure).

@@ -2,7 +2,7 @@
 
 Author: Boaz Cohen, independent researcher. 23 December 2026. Model tested: GPTZero API `2026-11-04-base` (shown as 5.0b). All numbers were recomputed offline from saved API responses and scan logs.
 
-The author has a financial interest: passages from this study were submitted to GPTZero's paid bounty program, and GPTZero sponsored the API plan used here. The author directed the research closely and used AI assistants for much of the hands-on work. Both are described under Disclosure and Use of AI tools.
+I have a financial interest: I submitted passages from this study to GPTZero's paid bounty program, and GPTZero sponsored the API plan used here. I directed the research closely and used AI assistants for much of the hands-on work. Both are described under Disclosure and Use of AI tools.
 
 ## Summary
 
@@ -236,13 +236,13 @@ Panthi's edits and our comparison are not equivalent. Panthi changed a few words
 
 ## Disclosure
 
-The author has a financial interest in this topic. GPTZero runs a public bounty program that pays for false positives. Seven passages from this study were submitted to it: some have been accepted for payment, one was confirmed but not paid, and others are still being reviewed. The eight withheld passages stay unnamed until all of those claims are settled, so for now readers cannot check them against this paper.
+I have a financial interest in this topic. GPTZero runs a public bounty program that pays for false positives. I submitted seven passages from this study to it: some have been accepted for payment, one was confirmed but not paid, and others are still being reviewed. The eight withheld passages stay unnamed until all of those claims are settled, so for now readers cannot check them against this paper.
 
 This paper will also be entered for the monthly prize GPTZero offers for research that uses its detector. The scans were made on an API plan that GPTZero sponsors (2 million words a month). GPTZero had no part in the design, the analysis or the text.
 
 ## Use of AI tools
 
-The author directed the research closely throughout, and it was not run autonomously. AI assistants did much of the hands-on work. Anthropic's Claude wrote the collection, scanning and analysis scripts, ran scans, checked hits against dated sources, reviewed the analysis and drafted this text. Google's Gemini collected source texts and ran scans in some rounds. Both were also used to review the paper for mistakes. Any errors are the author's.
+I directed the research closely throughout, and it was not run autonomously. AI assistants did much of the hands-on work. Anthropic's Claude wrote the collection, scanning and analysis scripts, ran scans, checked hits against dated sources, reviewed the analysis and drafted this text. Google's Gemini collected source texts and ran scans in some rounds. Both were also used to review the paper for mistakes. Any errors are mine.
 
 ## Data and reproducibility
 
