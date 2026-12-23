@@ -4,7 +4,7 @@ Quran 64:1-12 scores 100% AI on GPTZero 5.0 in the Sahih International translati
 
 ![AI scores for Quran 64:1-12 in five English translations](data/same_verses.png)
 
-That is one of the passages where the gap is largest. On 23 passages chosen without looking at any score, Sahih International was only slightly higher than the others and nothing was labeled AI.
+That is one of the passages where the gap is largest. On 23 passages chosen without looking at any score, Sahih International usually scored highest, but only slightly, and nothing was labeled AI.
 
 Read the [full paper](paper.md). It covers 4,060 scans of human writing, the comparison between translations, two windows of the Universal Declaration of Human Rights that score 2% and 100%, and the limits of all this.
 
