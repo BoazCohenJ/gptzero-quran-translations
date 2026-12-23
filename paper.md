@@ -242,7 +242,7 @@ This paper will also be entered for the monthly prize GPTZero offers for researc
 
 ## Use of AI tools
 
-I directed the research closely throughout, and it was not run autonomously. AI assistants did much of the hands-on work. Anthropic's Claude wrote the collection, scanning and analysis scripts, ran scans, checked hits against dated sources, reviewed the analysis and drafted this text. Google's Gemini collected source texts and ran scans in some rounds. Both were also used to review the paper for mistakes. Any errors are mine.
+I directed the research closely throughout, and it was not run autonomously. AI assistants did much of the hands-on work. Anthropic's Claude wrote the collection, scanning and analysis scripts, ran scans, checked hits against dated sources, reviewed the analysis and drafted this text. Google's Gemini collected source texts and ran scans in some rounds. Both were also used to review the paper for mistakes I had made while writing the first version. Any errors are mine.
 
 ## Data and reproducibility
 
