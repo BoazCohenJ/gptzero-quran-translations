@@ -4,6 +4,8 @@ Author: Boaz Cohen, independent researcher. 23 December 2026. Model tested: GPTZ
 
 I have a financial interest: I submitted passages from this study to GPTZero's paid bounty program, and GPTZero sponsored the API plan used here. I directed the research closely and used AI assistants for much of the hands-on work. Both are described under Disclosure and Use of AI tools.
 
+*28 December 2026: two further tests are in a separate [update](update.md). The text below is unchanged.*
+
 ## Summary
 
 We scanned 4,060 distinct human-written passages (1.58 million words, nearly all dated 2020 or earlier) on GPTZero 5.0, one document per request. The median document score is 0.00004 and 92.5% of scans score below 0.1. The 305 scans at 0.1 or above collapse to 48 distinct passages once overlapping windows are merged. Most come from two scripture translations (158 scans), one software license, and a few finance, regulatory, policy and health documents. GPTZero labeled 47 of the 305 AI and most of the rest human.
