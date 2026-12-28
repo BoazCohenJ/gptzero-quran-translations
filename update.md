@@ -60,6 +60,8 @@ The two maps were made 19 days apart, and the model version was not recorded for
 
 The paper says it cannot separate exact words from style because it had no word-substitution test. The swaps show how much a few words can move these scores, but the cause remains open.
 
+Ten days before my paper, eddiezhan published [Same Text, Different Verdicts](https://github.com/eddiezhan/gptzero-verdict-instability) (13 December 2026), which compares two English translations of the same text on GPTZero 5.0. Of 13 propositions from Euclid's *Elements*, two scored 1.00 in Joyce's translation and 0.04 and 0.02 in Heath's. The other 11 were labeled human in both. I had not found this report when I published, and the paper should have cited it. Its main point, that the same content can get opposite verdicts in two translations, came before mine.
+
 Sugam Panthi's [earlier post](https://spanthi.com/blog/gptzero-human-writing/) tested three separate wording edits on one bank's earnings release, and all three left it at 1.0. Putting in the previous quarter's figures lowered it to 0.22, and small random changes to its figures to between 0.10 and 0.55. So that text was also sensitive to small changes, but in its numbers.
 
 ## Limitations
